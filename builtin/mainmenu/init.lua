@@ -44,7 +44,8 @@ local tabs = {
 	content  = dofile(menupath .. DIR_DELIM .. "tab_content.lua"),
 	about = dofile(menupath .. DIR_DELIM .. "tab_about.lua"),
 	local_game = dofile(menupath .. DIR_DELIM .. "tab_local.lua"),
-	play_online = dofile(menupath .. DIR_DELIM .. "tab_online.lua")
+	play_online = dofile(menupath .. DIR_DELIM .. "tab_online.lua"),
+	profile = dofile(menupath .. DIR_DELIM .. "tab_profile.lua"),
 }
 
 local function main_event_handler(tabview, event)
@@ -113,6 +114,7 @@ local function init_globals()
 	tv_main:add(tabs.local_game)
 	tv_main:add(tabs.play_online)
 	tv_main:add(tabs.content)
+	tv_main:add(tabs.profile)
 	tv_main:add(tabs.about)
 
 	tv_main:set_global_event_handler(main_event_handler)

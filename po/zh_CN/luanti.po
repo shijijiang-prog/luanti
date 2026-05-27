@@ -1446,6 +1446,10 @@ msgstr "服务器端口"
 msgid "Start Game"
 msgstr "启动游戏"
 
+#: builtin/mainmenu/tab_profile.lua
+msgid "Profile"
+msgstr "我的档案"
+
 #: builtin/mainmenu/tab_local.lua
 msgid "You need to install a game before you can create a world."
 msgstr "您需要先安装一个子游戏才能创建新的世界。"
